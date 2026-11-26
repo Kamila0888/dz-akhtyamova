@@ -48,17 +48,8 @@ require __DIR__ . '/includes/header.php';
                 <?php
                 $text = 'Музей Ароматов - это место, где оживают истории через запахи. Мы бережно сохраняем наследие парфюмерного искусства и делимся им с вами';
 
-                //Задание 1
-                $words = explode(' ', $text);
-                $colored_text = '';
-                for ($i = 0; $i < count($words); $i++) {
-                    if ($i % 2 == 0) {
-                        $colored_text .= '<span style="color:#613700">' . $words[$i] . '</span> ';
-                    } else {
-                        $colored_text .= '<span style="color:#ffc88b">' . $words[$i] . '</span> ';
-                    }
-                }
-                echo $colored_text;
+                // Вызываем функцию и выводим то, что она вернула
+                echo getColoredText($text);
                 ?>
             </p>
         </div>
@@ -110,68 +101,4 @@ require __DIR__ . '/includes/header.php';
                     <div class="block-review__description">
                         <p>Потрясающее место! Каждый <br> аромат в другую эпоху.</p>
                     </div>
-                </div>
-            </div>
-            <div class="block-review">
-                <img src="content/images/logo-2.png" alt="Логотип">
-                <div class="group-block-review__text">
-                    <div class="block-review-name-stars">
-                        <p>Екатерина Л</p>
-                        <img src="content/images/stars.png" alt="Звезды">
-                    </div>
-                    <div class="block-review__description">
-                        <p>Люблю сюда возвращаться. <br> Всегда можно открыть для <br> себя что то новое</p>
-                    </div>
-                </div>
-            </div>
-            <div class="block-review">
-                <img src="content/images/logo-3.png" alt="Логотип">
-                <div class="group-block-review__text">
-                    <div class="block-review-name-stars">
-                        <p>Максим П</p>
-                        <img src="content/images/stars.png" alt="Звезды">
-                    </div>
-                    <div class="block-review__description">
-                        <p>Купил аромат “Восточные сны” - <br> невероятно стойкий и утонченный. <br> Отличный сервис
-                            и упаковка!</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="new-products">
-        <img src="content/images/inp-5.png" alt="Почта">
-        <div class="group-new-products__text">
-            <p class="new-products__heading">Будьте в курсе новинок</p>
-            <p class="new-products__text">Подпишись на рассылку , чтобы первыми узнать <br>
-                о новинках и специальных предложениях.</p>
-        </div>
-        <input class="new-products__input" type="email" placeholder="Ваш email">
-    </section>
-
-    <?php
-    $text_for_count = 'Музей Ароматов - это место, где оживают истории через запахи. Мы бережно сохраняем наследие парфюмерного искусства и делимся им с вами';
-
-    //Задание 2
-    $vowels_list = 'аеёиоуыэюя';
-    $count_vowels = 0;
-    for ($i = 0; $i < mb_strlen($text_for_count); $i++) {
-        if (strpos($vowels_list, mb_substr($text_for_count, $i, 1)) !== false) {
-            $count_vowels++;
-        }
-    }
-    //Задание 3
-    $count_words = count(explode(' ', $text_for_count));
-    ?>
-
-    <div style="text-align: right; margin: 20px 0; font-size: 14px; font-family: Arial, sans-serif;">
-        <p>Количество гласных букв: <b><?php echo $count_vowels; ?></b></p>
-        <p>Количество слов: <b><?php echo $count_words; ?></b></p>
-
-</main>
-</div>
-<script src="content/script/main.js"></script>
-<?php require __DIR__ . '/includes/footer.php'; ?>
-</body>
-</html>
+                </div
