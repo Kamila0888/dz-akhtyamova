@@ -1,13 +1,14 @@
 <?php
+require __DIR__ . '/../function/function.php';
 $hour = date('G');
-if ($hour >= 8 && $hour < 24) {
+if ($hour >= 8 && $hour < 20) {
     $theme = 'style.css';
 } else {
     $theme = 'night.css';
 }
 $base = $base ?? '';
 ?>
-<!doctype html>
+<!Doctype html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
